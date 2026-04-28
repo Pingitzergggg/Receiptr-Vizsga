@@ -115,7 +115,7 @@ src/
 2. [David Reicher](https://github.com/Fyrra1)
 3. [David Horvath](https://github.com/TrxpleD23)
 
-*For further information read the [Receiptr Docs](https://drive.google.com/drive/folders/1hDCuP7y4lZ4v9eDndVl5oTH0D2XoBZwg?usp=sharing)*
+*For further information read the [Receiptr Docs](https://drive.google.com/file/d/1W65TIqTxzy4hPKNHZzRFK7hIqHhRQCzQ/view?usp=sharing)*
 
 *This software is under the MIT License*<br>
 *© 2026 David Pingitzer All Rights Reserved*
